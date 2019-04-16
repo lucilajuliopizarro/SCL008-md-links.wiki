@@ -1,3 +1,4 @@
+Leer y analizar:
 README.md con descripción del módulo
 Instrucciones de instalación/uso, 
 Documentación del API y ejemplos. 
