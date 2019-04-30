@@ -1,0 +1,1 @@
+Se realizara estudio de taller de promesas, se toma ejemplo y se practica el cual se realizara pruebas de extracción de links con promesas.
